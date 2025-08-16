@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Discover delicious, healthy recipes with detailed instructions and nutrition info. 22 complete recipes for every meal.">
+    <title>Crunchy Delights | Healthy Recipes & Cooking Blog</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo"
+                    style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 1.3rem; text-decoration: none; color: var(--text);">
+                    <span style="font-size: 1.8rem;">🥜</span>
+                    <span>Crunchy Delights</span>
+                </a>
+                <div class="nav-links">
+                    <a href="#features">Features</a>
+                    <a href="#recipes">Recipes</a>
+                    <a href="#subscribe">Subscribe</a>
+                    <a href="blog.html" class="btn btn-outline">
+                        <i class="fas fa-utensils"></i> All Recipes
+                    </a>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Delicious Recipes Made with Love</h1>
+            <p>Discover our collection of healthy, easy-to-follow recipes that are as nutritious as they are delicious.
+            </p>
+            <a href="#recipes" class="btn">Explore Our Recipes</a>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-title">
+                <h2>Why Choose Our Recipes</h2>
+                <p>Delicious, healthy recipes with detailed instructions and nutritional information.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>22 Complete Recipes</h3>
+                    <p>From quick 5-minute snacks to elaborate 4-hour desserts, covering breakfast, lunch, dinner, and
+                        more.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Detailed Nutrition Info</h3>
+                    <p>Every recipe includes complete nutritional breakdown with calories, protein, carbs, and more.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-search"></i>
+                    </div>
+                    <h3>Easy Recipe Search</h3>
+                    <p>Find recipes by category, cooking time, difficulty level, or search by ingredients and keywords.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog/Recipes Section -->
+    <section class="blog-section" id="recipes">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-subtitle">Healthy Eating</span>
+                <h2>Recipes & Blog</h2>
+                <p>Discover delicious recipes and healthy eating tips from our kitchen to yours</p>
+            </div>
+
+            <div class="blog-grid">
+                <!-- Recipe Card 1 -->
+                <article class="recipe-card" data-aos="fade-up">
+                    <div class="recipe-image">
+                        <img src="images/Rainbow Veggie Power Bowl.jpg" alt="Rainbow Veggie Bowl">
+                        <button class="save-recipe" data-recipe-id="rainbow-veggie-bowl" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Lunch</div>
+                        <h3>Rainbow Veggie Power Bowl</h3>
+                        <div class="recipe-difficulty easy"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Packed with fresh vegetables, quinoa, and our signature tahini dressing for a nutritious and
+                            satisfying meal.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">385 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">16g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">52g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">12g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">14g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">9g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="recipes/rainbow-veggie-power-bowl.html" class="read-more">View
+                                Recipe <i class="fas fa-arrow-right"></i></a>
+                            <button class="print-recipe" data-recipe-id="rainbow-veggie-bowl" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Recipe Card 2 -->
+                <article class="recipe-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="recipe-image">
+                        <img src="images/No-Bake Energy Balls.jpg" alt="Energy Balls">
+                        <button class="save-recipe" data-recipe-id="energy-balls" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Snack</div>
+                        <h3>No-Bake Energy Balls</h3>
+                        <div class="recipe-difficulty medium"><i class="fas fa-signal"></i> Medium</div>
+                        <p>Perfect on-the-go snack made with oats, nuts, and dates. Naturally sweetened and packed with
+                            energy.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">135 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">7g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">12g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="recipes/no-bake-energy-balls.html" class="read-more">View
+                                Recipe <i class="fas fa-arrow-right"></i></a>
+                            <button class="print-recipe" data-recipe-id="energy-balls" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Recipe Card 3 -->
+                <article class="recipe-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="recipe-image">
+                        <img src="images/Superfood Smoothie Bow.jpg" alt="Smoothie Bowl">
+                        <button class="save-recipe" data-recipe-id="smoothie-bowl" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Breakfast</div>
+                        <h3>Superfood Smoothie Bowl</h3>
+                        <div class="recipe-difficulty hard"><i class="fas fa-signal"></i> Hard</div>
+                        <p>Start your day right with this antioxidant-rich bowl topped with fresh fruits and crunchy
+                            granola.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">320 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">12g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">55g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">8g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">7g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="recipes/superfood-smoothie-bowl.html" class="read-more">View
+                                Recipe <i class="fas fa-arrow-right"></i></a>
+                            <button class="print-recipe" data-recipe-id="smoothie-bowl" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+
+            <div class="text-center" style="margin-top: 3rem;">
+                <a href="./blog.html" class="btn btn-primary"
+                    style="font-size: 1.1rem; padding: 1rem 2rem; font-weight: 600; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); transition: all 0.3s ease;">
+                    <i class="fas fa-utensils" style="margin-right: 0.5rem;"></i>
+                    View All Recipes
+                    <i class="fas fa-arrow-right" style="margin-left: 0.5rem;"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter" id="subscribe">
+        <div class="container">
+            <div class="section-title">
+                <h2>Stay Updated</h2>
+                <p>Subscribe to our newsletter for new recipes, cooking tips, and healthy eating updates.</p>
+            </div>
+            <form class="newsletter-form" id="emailForm">
+                <div class="form-group">
+                    <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                </div>
+                <button type="submit" class="btn">Subscribe</button>
+            </form>
+            <p id="successMessage" style="display: none; margin-top: 1rem; color: var(--primary);">
+                Thank you for subscribing!
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo"
+                        style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 1.2rem; text-decoration: none; color: var(--text);">
+                        <span style="font-size: 1.5rem;">🥜</span>
+                        <span>Crunchy Delights</span>
+                    </a>
+                    <p>Delicious, healthy recipes made with love and the finest natural ingredients.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/crunchydelights" aria-label="Facebook" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/crunchydelights" aria-label="Instagram" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com/crunchydelights" aria-label="Twitter" target="_blank"><i
+                                class="fab fa-twitter"></i></a>
+                        <a href="https://pinterest.com/crunchydelights" aria-label="Pinterest" target="_blank"><i
+                                class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#recipes">Recipes</a></li>
+                        <li><a href="blog.html">All Recipes</a></li>
+                        <li><a href="#subscribe">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Recipe Resources</h3>
+                    <ul>
+                        <li><a href="#subscribe">Newsletter</a></li>
+                        <li><a href="blog.html">Browse Recipes</a></li>
+                        <li><a href="blog.html">Cooking Tips</a></li>
+                        <li><a href="blog.html">Nutrition Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="legal/privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="legal/terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="legal/cookie-policy.html">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="blog.html">🥣 Breakfast</a></li>
+                        <li><a href="blog.html">🥗 Lunch</a></li>
+                        <li><a href="blog.html">🍝 Dinner</a></li>
+                        <li><a href="blog.html">🥜 Snacks</a></li>
+                        <li><a href="blog.html">🍰 Desserts</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Crunchy Delights. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Add modal structure before the closing body tag -->
+    <div id="recipeModal" class="recipe-modal" style="display:none;">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modalTitle"></h2>
+            <div class="modal-details">
+                <p><strong>Difficulty:</strong> <span id="modalDifficulty"></span></p>
+                <p><strong>Servings:</strong> <span id="modalServings"></span></p>
+                <p><strong>Ingredients:</strong> <span id="modalIngredients"></span></p>
+                <p><strong>Instructions:</strong> <span id="modalInstructions"></span></p>
+            </div>
+        </div>
+    </div>
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

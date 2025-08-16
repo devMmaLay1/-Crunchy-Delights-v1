@@ -1,0 +1,1933 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover delicious and healthy recipes from Crunchy Delights. Find inspiration for breakfast, lunch, dinner, and snacks.">
+    <title>Recipes & Blog | Crunchy Delights</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="index.html" class="logo" style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 1.3rem; text-decoration: none; color: var(--text);">
+                    <span style="font-size: 1.8rem;">🥜</span>
+                    <span>Crunchy Delights</span>
+                </a>
+                <div class="nav-links">
+                    <a href="index.html#features">Features</a>
+                    <a href="index.html#recipes">Recipes</a>
+                    <a href="index.html#subscribe">Subscribe</a>
+                    <a href="index.html" class="btn btn-outline">
+                        <i class="fas fa-home"></i> Home
+                    </a>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Blog Hero -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Delicious Recipes</h1>
+            <p>Discover healthy and tasty recipes for every occasion</p>
+        </div>
+    </section>
+
+    <!-- Featured Recipe -->
+    <section class="featured-recipe">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-subtitle">Featured Recipe</span>
+                <h2>Rainbow Buddha Bowl</h2>
+            </div>
+            <div class="featured-recipe-content">
+                <div class="featured-recipe-image">
+                    <img src="images/Rainbow Buddha Bowl.jpg" alt="Rainbow Buddha Bowl">
+                    <div class="recipe-meta">
+                        <span><i class="far fa-clock"></i> 20 min</span>
+                        <span><i class="fas fa-utensils"></i> 2 servings</span>
+                        <span><i class="fas fa-fire"></i> 450 kcal</span>
+                    </div>
+                </div>
+                <div class="featured-recipe-details">
+                    <h3>Ingredients</h3>
+                    <ul class="ingredients-list">
+                        <li>1 cup cooked quinoa</li>
+                        <li>1 sweet potato, roasted</li>
+                        <li>1 cup chickpeas, roasted</li>
+                        <li>2 cups mixed greens</li>
+                        <li>1 avocado, sliced</li>
+                        <li>1/2 cup red cabbage, shredded</li>
+                        <li>1/4 cup hummus</li>
+                        <li>2 tbsp tahini dressing</li>
+                        <li>1 tbsp sesame seeds</li>
+                    </ul>
+                    <a href="recipes/rainbow-buddha-bowl.html" class="btn btn-primary">
+                        View Full Recipe
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recipe Categories -->
+    <section class="recipe-categories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Browse by Category</h2>
+                <p>Find the perfect recipe for any meal or occasion</p>
+            </div>
+            <div class="categories-grid">
+                <button class="category-card" data-category="breakfast" style="background-image: url('images/Superfood Smoothie Bow.jpg');">
+                    <div class="category-content">
+                        <h3>Breakfast</h3>
+                        <span>5 Recipes</span>
+                    </div>
+                </button>
+                <button class="category-card" data-category="lunch" style="background-image: url('images/Rainbow Veggie Power Bowl.jpg');">
+                    <div class="category-content">
+                        <h3>Lunch</h3>
+                        <span>6 Recipes</span>
+                    </div>
+                </button>
+                <button class="category-card" data-category="snacks" style="background-image: url('images/No-Bake Energy Balls.jpg');">
+                    <div class="category-content">
+                        <h3>Snacks</h3>
+                        <span>3 Recipes</span>
+                    </div>
+                </button>
+                <button class="category-card" data-category="dinner" style="background-image: url('images/Spaghetti Bolognese.jpg');">
+                    <div class="category-content">
+                        <h3>Dinner</h3>
+                        <span>4 Recipes</span>
+                    </div>
+                </button>
+                <button class="category-card" data-category="desserts" style="background-image: url('images/Chocolate Avocado Mousse.jpg');">
+                    <div class="category-content">
+                        <h3>Desserts</h3>
+                        <span>2 Recipes</span>
+                    </div>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- All Recipes -->
+    <section class="all-recipes">
+        <div class="container">
+            <div class="section-header">
+                <h2>Latest Recipes</h2>
+                <div class="recipes-controls" style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap;margin-top:1rem;">
+                    <div class="recipe-search-container" style="flex:1;min-width:250px;position:relative;">
+                        <input type="text" class="recipe-search" placeholder="Search recipes: smoothie, quinoa, healthy..." style="width:100%;padding:0.75rem 1rem;border:2px solid #e0e0e0;border-radius:8px;font-size:1rem;">
+                        <div class="recipe-search-suggestions" style="display:none;position:absolute;top:100%;left:0;right:0;background:white;border:1px solid #ddd;border-top:none;border-radius:0 0 8px 8px;box-shadow:0 4px 12px rgba(0,0,0,0.1);z-index:10;">
+                            <div class="suggestions-header" style="padding:0.75rem 1rem;background:#f8f9fa;font-weight:600;color:var(--text);border-bottom:1px solid #eee;">
+                                Popular Recipe Searches
+                            </div>
+                            <div class="recipe-suggestion-item" data-search="smoothie" style="padding:0.5rem 1rem;cursor:pointer;border-bottom:1px solid #f0f0f0;">
+                                <i class="fas fa-search" style="color:var(--text-muted);margin-right:0.5rem;"></i>
+                                smoothie bowl recipes
+                            </div>
+                            <div class="recipe-suggestion-item" data-search="quinoa" style="padding:0.5rem 1rem;cursor:pointer;border-bottom:1px solid #f0f0f0;">
+                                <i class="fas fa-search" style="color:var(--text-muted);margin-right:0.5rem;"></i>
+                                quinoa power bowls
+                            </div>
+                            <div class="recipe-suggestion-item" data-search="energy" style="padding:0.5rem 1rem;cursor:pointer;border-bottom:1px solid #f0f0f0;">
+                                <i class="fas fa-search" style="color:var(--text-muted);margin-right:0.5rem;"></i>
+                                energy snacks
+                            </div>
+                            <div class="recipe-suggestion-item" data-search="healthy" style="padding:0.5rem 1rem;cursor:pointer;">
+                                <i class="fas fa-search" style="color:var(--text-muted);margin-right:0.5rem;"></i>
+                                healthy breakfast
+                            </div>
+                        </div>
+                    </div>
+                    <div class="recipe-filters">
+                        <button class="filter-btn active" data-filter="all">All</button>
+                        <button class="filter-btn" data-filter="popular">Popular</button>
+                        <button class="filter-btn" data-filter="newest">Newest</button>
+                    </div>
+                </div>
+                
+                <!-- Recipe Quick Filters -->
+                <div class="recipe-quick-filters" style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.5rem;align-items:center;">
+                    <span style="font-size:0.9rem;color:var(--text-muted);margin-right:0.5rem;">Quick filters:</span>
+                    <button class="recipe-category-tag" data-category="breakfast" style="background:#e8f5e9;color:var(--primary);border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;cursor:pointer;">
+                        🥣 Breakfast
+                    </button>
+                    <button class="recipe-category-tag" data-category="lunch" style="background:#e3f2fd;color:#1976d2;border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;cursor:pointer;">
+                        🥗 Lunch
+                    </button>
+                    <button class="recipe-category-tag" data-category="dinner" style="background:#ffebee;color:#d32f2f;border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;cursor:pointer;">
+                        🍝 Dinner
+                    </button>
+                    <button class="recipe-category-tag" data-category="snacks" style="background:#fff3e0;color:#f57c00;border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;cursor:pointer;">
+                        🥜 Snacks
+                    </button>
+                    <button class="recipe-category-tag" data-category="desserts" style="background:#fce4ec;color:#c2185b;border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;cursor:pointer;">
+                        🍰 Desserts
+                    </button>
+                    <button class="recipe-category-tag" data-category="quick" style="background:#f3e5f5;color:#7b1fa2;border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;cursor:pointer;">
+                        ⚡ Quick (< 15 min)
+                    </button>
+                </div>
+            </div>
+            <div class="recipes-grid">
+                <!-- Recipe cards will be dynamically loaded here -->
+
+
+
+
+
+
+                <!-- Additional Recipe Cards for Better Pagination -->
+                <div class="recipe-card" data-category="desserts">
+                    <div class="recipe-image">
+                        <img src="images/Chocolate Avocado Mousse.jpg" alt="Chocolate Avocado Mousse">
+                        <div class="recipe-time">20 min</div>
+                        <button class="save-recipe" data-recipe-id="chocolate-mousse" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Desserts</div>
+                        <h3>Chocolate Avocado Mousse</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Medium</div>
+                        <p>Rich and creamy chocolate mousse made with avocados for a healthy twist on a classic dessert.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">165 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">22g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">11g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">6g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">16g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" data-title="Chocolate Avocado Mousse" data-difficulty="Medium" data-difficulty-class="medium" data-servings="4" data-ingredients="2 ripe avocados;1/4 cup cocoa powder;1/4 cup maple syrup;2 tbsp almond milk;1 tsp vanilla extract;Pinch of salt;Fresh berries for topping" data-instructions="Scoop avocado flesh into a food processor.;Add cocoa powder, maple syrup, almond milk, vanilla, and salt.;Process until smooth and creamy.;Chill for 30 minutes before serving.;Top with fresh berries and enjoy!">View Recipe <i class="fas fa-arrow-right"></i></a>
+                            <button class="print-recipe" data-recipe-id="chocolate-mousse" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="recipe-card" data-category="breakfast">
+                    <div class="recipe-image">
+                        <img src="images/Overnight Oats with Berries.jpg" alt="Overnight Oats">
+                        <div class="recipe-time">5 min</div>
+                        <button class="save-recipe" data-recipe-id="overnight-oats" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Breakfast</div>
+                        <h3>Overnight Oats with Berries</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Prepare your breakfast the night before with these delicious and nutritious overnight oats.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">285 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">10g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">48g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">7g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">8g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">15g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" data-title="Overnight Oats with Berries" data-difficulty="Easy" data-difficulty-class="easy" data-servings="1" data-ingredients="1/2 cup rolled oats;1/2 cup almond milk;1 tbsp chia seeds;1 tbsp maple syrup;1/2 tsp vanilla extract;1/4 cup mixed berries;1 tbsp chopped nuts" data-instructions="Mix oats, almond milk, chia seeds, maple syrup, and vanilla in a jar.;Stir well and refrigerate overnight.;In the morning, top with berries and nuts.;Enjoy cold or at room temperature.">View Recipe <i class="fas fa-arrow-right"></i></a>
+                            <button class="print-recipe" data-recipe-id="overnight-oats" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Boiled Eggs with Bread and Tea Recipe Card -->
+                <div class="recipe-card" data-category="breakfast">
+                    <div class="recipe-image">
+                        <img src="images/Boiled Eggs with Bread and Tea.jpg" alt="Boiled Eggs with Bread and Tea">
+                        <div class="recipe-time">15 min</div>
+                        <button class="save-recipe" data-recipe-id="boiled-eggs-bread-tea" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Breakfast</div>
+                        <h3>Boiled Eggs with Bread and Tea</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Classic comfort breakfast featuring perfectly boiled eggs served with toasted bread and a warm cup of tea. Simple, nutritious, and satisfying.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">325 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">16g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">38g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">10g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">2g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Boiled Eggs with Bread and Tea" 
+                               data-difficulty="Easy" 
+                               data-difficulty-class="easy" 
+                               data-servings="2" 
+                               data-ingredients="4 large eggs;4 slices whole grain bread;2 tbsp butter;2 tea bags (black tea or your preference);2 cups water;2 tsp honey or sugar (optional);2 tbsp milk (optional);Salt and pepper to taste;Fresh herbs for garnish (optional)" 
+                               data-instructions="Fill a medium saucepan with water and bring to a rolling boil.;Gently lower eggs into boiling water using a spoon. Cook for 6-7 minutes for soft-boiled or 10-12 minutes for hard-boiled.;While eggs cook, toast bread slices until golden brown.;Boil 2 cups of water in a kettle or saucepan for tea.;Remove eggs from water and place in cold water to stop cooking. Let cool for 2-3 minutes.;Steep tea bags in hot water for 3-5 minutes. Add honey and milk if desired.;Butter the toasted bread while still warm.;Carefully peel the eggs and cut in half. Season with salt and pepper.;Arrange eggs and buttered toast on plates.;Serve immediately with hot tea and enjoy your comforting breakfast.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="boiled-eggs-bread-tea" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Oats with Milk, Banana & Honey Recipe Card -->
+                <div class="recipe-card" data-category="breakfast">
+                    <div class="recipe-image">
+                        <img src="images/Oats with Milk, Banana & Honey.jpg" alt="Oats with Milk, Banana & Honey">
+                        <div class="recipe-time">10 min</div>
+                        <button class="save-recipe" data-recipe-id="oats-milk-banana-honey" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Breakfast</div>
+                        <h3>Oats with Milk, Banana & Honey</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Creamy, wholesome oatmeal topped with fresh banana slices and natural honey. A nutritious start to your day that's both filling and delicious.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">340 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">12g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">58g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">8g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">8g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">28g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Oats with Milk, Banana & Honey" 
+                               data-difficulty="Easy" 
+                               data-difficulty-class="easy" 
+                               data-servings="2" 
+                               data-ingredients="1 cup rolled oats;2 cups whole milk;2 ripe bananas, sliced;3 tbsp honey;1/4 tsp vanilla extract;1/4 tsp cinnamon;Pinch of salt;2 tbsp chopped walnuts (optional);1 tbsp chia seeds (optional)" 
+                               data-instructions="In a medium saucepan, bring milk to a gentle simmer over medium heat.;Add rolled oats, vanilla extract, cinnamon, and a pinch of salt.;Reduce heat to low and cook for 5-7 minutes, stirring occasionally, until oats are creamy and tender.;Remove from heat and let stand for 2 minutes to thicken.;Divide oatmeal between two bowls.;Top each bowl with sliced bananas arranged in a fan pattern.;Drizzle honey generously over the bananas and oats.;Sprinkle with chopped walnuts and chia seeds if using.;Serve immediately while warm and enjoy this comforting breakfast.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="oats-milk-banana-honey" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pancakes with Syrup or Fruit Topping Recipe Card -->
+                <div class="recipe-card" data-category="breakfast">
+                    <div class="recipe-image">
+                        <img src="images/Pancakes with Syrup or Fruit Topping.jpg" alt="Pancakes with Syrup or Fruit Topping">
+                        <div class="recipe-time">25 min</div>
+                        <button class="save-recipe" data-recipe-id="pancakes-syrup-fruit" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Breakfast</div>
+                        <h3>Pancakes with Syrup or Fruit Topping</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Fluffy, golden pancakes served with maple syrup and fresh fruit toppings. A weekend breakfast favorite that's perfect for the whole family.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">385 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">10g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">62g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">10g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">4g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">28g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Pancakes with Syrup or Fruit Topping" 
+                               data-difficulty="Easy" 
+                               data-difficulty-class="easy" 
+                               data-servings="4" 
+                               data-ingredients="2 cups all-purpose flour;2 tbsp sugar;2 tsp baking powder;1/2 tsp salt;2 large eggs;1 3/4 cups milk;1/4 cup melted butter;1 tsp vanilla extract;Butter for cooking;1/2 cup maple syrup;1 cup mixed fresh berries;1 banana, sliced;Powdered sugar for dusting" 
+                               data-instructions="In a large bowl, whisk together flour, sugar, baking powder, and salt.;In another bowl, beat eggs, then whisk in milk, melted butter, and vanilla extract.;Pour wet ingredients into dry ingredients and stir until just combined. Don't overmix - lumps are okay.;Let batter rest for 5 minutes while heating the pan.;Heat a non-stick pan or griddle over medium heat. Add a little butter.;Pour 1/4 cup of batter for each pancake onto the hot pan.;Cook until bubbles form on surface and edges look set, about 2-3 minutes.;Flip and cook until golden brown on the other side, 1-2 minutes more.;Keep pancakes warm in a 200°F oven while making the rest.;Serve stacked pancakes with maple syrup, fresh berries, and banana slices.;Dust with powdered sugar and serve immediately.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="pancakes-syrup-fruit" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Yogurt with Granola Recipe Card -->
+                <div class="recipe-card" data-category="breakfast">
+                    <div class="recipe-image">
+                        <img src="images/Yogurt with Granola.jpg" alt="Yogurt with Granola">
+                        <div class="recipe-time">5 min</div>
+                        <button class="save-recipe" data-recipe-id="yogurt-granola" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Breakfast</div>
+                        <h3>Yogurt with Granola</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Creamy Greek yogurt layered with crunchy granola and fresh berries. A quick, healthy breakfast that's packed with protein and probiotics.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">265 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">16g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">32g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">7g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">5g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">20g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Yogurt with Granola" 
+                               data-difficulty="Easy" 
+                               data-difficulty-class="easy" 
+                               data-servings="2" 
+                               data-ingredients="2 cups Greek yogurt (plain or vanilla);1/2 cup granola;1/2 cup mixed fresh berries (blueberries, strawberries, raspberries);2 tbsp honey;1 tbsp chopped almonds;1 tbsp chia seeds (optional);Fresh mint leaves for garnish" 
+                               data-instructions="Divide half of the Greek yogurt between two serving bowls or glasses.;Sprinkle half of the granola over the yogurt in each bowl.;Add a layer of mixed fresh berries on top of the granola.;Add the remaining yogurt as the next layer.;Top with remaining granola and berries.;Drizzle honey over each serving.;Sprinkle with chopped almonds and chia seeds if using.;Garnish with fresh mint leaves.;Serve immediately for the best texture, or chill for up to 30 minutes before serving.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="yogurt-granola" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Jollof Rice Recipe Card -->
+                <div class="recipe-card" data-category="lunch">
+                    <div class="recipe-image">
+                        <img src="images/Jollof Rice with Grilled Chicken & Steamed Veggies.png" alt="Jollof Rice with Grilled Chicken">
+                        <div class="recipe-time">45 min</div>
+                        <button class="save-recipe" data-recipe-id="jollof-rice-chicken" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Lunch</div>
+                        <h3>Jollof Rice with Grilled Chicken & Steamed Veggies</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Medium</div>
+                        <p>Classic West African rice dish with a protein punch. Aromatic spiced rice served with perfectly grilled chicken and fresh steamed vegetables.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">485 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">32g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">58g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">10g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">5g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">6g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Jollof Rice with Grilled Chicken & Steamed Veggies" 
+                               data-difficulty="Medium" 
+                               data-difficulty-class="medium" 
+                               data-servings="4" 
+                               data-ingredients="2 cups jasmine rice;4 chicken breasts (6 oz each);1 large onion, diced;3 cloves garlic, minced;2 tbsp tomato paste;1 can (14 oz) diced tomatoes;2 cups chicken broth;1 tsp curry powder;1/2 tsp thyme;1/2 tsp paprika;1/4 tsp cayenne pepper;2 bay leaves;3 tbsp vegetable oil;Salt and black pepper to taste;2 cups mixed vegetables (carrots, green beans, broccoli);1 tbsp olive oil for grilling;Fresh parsley for garnish" 
+                               data-instructions="Season chicken breasts with salt, pepper, and 1 tsp curry powder. Let marinate for 15 minutes.;Heat 2 tbsp vegetable oil in a large pot over medium heat. Add diced onion and cook until softened, about 5 minutes.;Add minced garlic and cook for 1 minute until fragrant.;Stir in tomato paste and cook for 2 minutes, stirring constantly.;Add diced tomatoes, chicken broth, remaining curry powder, thyme, paprika, cayenne, and bay leaves. Bring to a boil.;Add rice to the pot, stir well, and reduce heat to low. Cover and simmer for 18-20 minutes until rice is tender.;Meanwhile, heat grill or grill pan over medium-high heat. Brush chicken with olive oil and grill for 6-7 minutes per side until cooked through (165°F internal temperature).;Steam mixed vegetables for 5-7 minutes until tender-crisp.;Remove bay leaves from rice and fluff with a fork. Season with salt and pepper to taste.;Slice grilled chicken and serve over jollof rice with steamed vegetables on the side.;Garnish with fresh parsley and serve immediately.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="jollof-rice-chicken" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Spaghetti Bolognese Recipe Card -->
+                <div class="recipe-card" data-category="dinner">
+                    <div class="recipe-image">
+                        <img src="images/Spaghetti Bolognese.jpg" alt="Spaghetti Bolognese">
+                        <div class="recipe-time">60 min</div>
+                        <button class="save-recipe" data-recipe-id="spaghetti-bolognese" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Dinner</div>
+                        <h3>Spaghetti Bolognese</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Medium</div>
+                        <p>Classic Italian comfort food featuring minced meat in a rich tomato sauce served over perfectly cooked spaghetti. A hearty, satisfying meal for the whole family.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">420 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">65g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">12g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">6g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">22g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Spaghetti Bolognese" 
+                               data-difficulty="Medium" 
+                               data-difficulty-class="medium" 
+                               data-servings="4" 
+                               data-ingredients="400g spaghetti pasta;500g ground beef (80/20 lean);1 large onion, finely diced;2 carrots, finely diced;2 celery stalks, finely diced;4 cloves garlic, minced;2 tbsp tomato paste;1 can (400g) crushed tomatoes;1/2 cup red wine (optional);1 cup beef broth;2 tbsp olive oil;1 tsp dried oregano;1 tsp dried basil;1/2 tsp dried thyme;2 bay leaves;Salt and black pepper to taste;1/4 cup fresh parsley, chopped;Parmesan cheese for serving;2 tbsp butter" 
+                               data-instructions="Bring a large pot of salted water to boil for the pasta.;Heat olive oil in a large heavy-bottomed pan over medium-high heat.;Add diced onion, carrots, and celery. Cook for 5-7 minutes until softened.;Add minced garlic and cook for 1 minute until fragrant.;Add ground beef, breaking it up with a spoon. Cook for 8-10 minutes until browned and no pink remains.;Stir in tomato paste and cook for 2 minutes, stirring constantly.;Pour in red wine (if using) and let it simmer for 2-3 minutes to cook off alcohol.;Add crushed tomatoes, beef broth, oregano, basil, thyme, and bay leaves.;Season with salt and pepper. Bring to a boil, then reduce heat to low.;Simmer the sauce for 30-40 minutes, stirring occasionally, until thick and rich.;Meanwhile, cook spaghetti according to package directions until al dente. Reserve 1/2 cup pasta water before draining.;Remove bay leaves from the sauce. Stir in butter and fresh parsley.;Add drained pasta to the sauce with a splash of pasta water. Toss to combine.;Serve immediately with freshly grated Parmesan cheese and extra parsley.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="spaghetti-bolognese" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fried Rice with Plantain and Egg Sauce Recipe Card -->
+                <div class="recipe-card" data-category="dinner">
+                    <div class="recipe-image">
+                        <img src="images/Fried Rice with Plantain and Egg Sauce.jpg" alt="Fried Rice with Plantain and Egg Sauce">
+                        <div class="recipe-time">35 min</div>
+                        <button class="save-recipe" data-recipe-id="fried-rice-plantain" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Dinner</div>
+                        <h3>Fried Rice with Plantain and Egg Sauce</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Medium</div>
+                        <p>Colorful and hearty rice with sweet fried plantains and protein-rich egg sauce. A vibrant West African-inspired dish that's both satisfying and nutritious.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">385 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">12g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">58g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">12g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">4g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Fried Rice with Plantain and Egg Sauce" 
+                               data-difficulty="Medium" 
+                               data-difficulty-class="medium" 
+                               data-servings="4" 
+                               data-ingredients="3 cups cooked jasmine rice (preferably day-old);2 ripe plantains, sliced;4 large eggs;1 large onion, diced;2 cloves garlic, minced;1 red bell pepper, diced;1 green bell pepper, diced;1 cup mixed vegetables (carrots, peas, green beans);3 tbsp vegetable oil;2 tbsp soy sauce;1 tsp curry powder;1/2 tsp thyme;1/4 tsp paprika;2 spring onions, chopped;Salt and pepper to taste;2 tbsp tomato paste;1/4 cup chicken or vegetable broth;Fresh cilantro for garnish" 
+                               data-instructions="Heat 1 tbsp oil in a large pan over medium heat. Fry plantain slices until golden brown on both sides (3-4 minutes per side). Set aside.;Beat eggs with salt and pepper. Scramble in the same pan until just set. Remove and set aside.;Heat remaining oil in the pan. Add diced onion and cook for 3-4 minutes until softened.;Add garlic, bell peppers, and mixed vegetables. Stir-fry for 5-6 minutes until vegetables are tender-crisp.;Stir in tomato paste and cook for 1 minute. Add curry powder, thyme, and paprika.;Add the cooked rice, breaking up any clumps. Stir-fry for 3-4 minutes.;Pour in soy sauce and broth. Mix well and cook for 2-3 minutes until heated through.;Gently fold in the scrambled eggs and fried plantains.;Season with salt and pepper to taste. Sprinkle with chopped spring onions.;Garnish with fresh cilantro and serve immediately while hot.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="fried-rice-plantain" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Pizza Recipe Card -->
+                <div class="recipe-card" data-category="dinner">
+                    <div class="recipe-image">
+                        <img src="images/pizza.jpg" alt="Homemade Pizza">
+                        <div class="recipe-time">25 min</div>
+                        <button class="save-recipe" data-recipe-id="homemade-pizza" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Dinner</div>
+                        <h3>Homemade Pizza</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Classic homemade pizza with fresh toppings and melted cheese. Perfect for family dinner or weekend treats.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">420 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">45g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">16g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">6g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Homemade Pizza" 
+                               data-difficulty="Easy" 
+                               data-difficulty-class="easy" 
+                               data-servings="4" 
+                               data-ingredients="1 pizza dough (store-bought or homemade);1/2 cup pizza sauce;2 cups mozzarella cheese, shredded;1/4 cup parmesan cheese, grated;2 tbsp olive oil;1 tsp dried oregano;1/2 tsp garlic powder;Fresh basil leaves;Optional toppings: pepperoni, mushrooms, bell peppers, onions, olives" 
+                               data-instructions="Preheat oven to 475°F (245°C). If using a pizza stone, place it in the oven while preheating.;Roll out pizza dough on a floured surface to desired thickness.;Transfer dough to a greased pizza pan or parchment paper if using a pizza stone.;Brush the edges with olive oil and sprinkle with garlic powder.;Spread pizza sauce evenly over the dough, leaving a 1-inch border for the crust.;Sprinkle mozzarella cheese evenly over the sauce.;Add your desired toppings and finish with parmesan cheese and oregano.;Bake for 12-15 minutes until crust is golden and cheese is bubbly.;Remove from oven and let cool for 2-3 minutes.;Garnish with fresh basil leaves, slice, and serve hot.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="homemade-pizza" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hotdog Recipe Card -->
+                <div class="recipe-card" data-category="lunch">
+                    <div class="recipe-image">
+                        <img src="images/HotDog.jpg" alt="Gourmet Hotdog">
+                        <div class="recipe-time">15 min</div>
+                        <button class="save-recipe" data-recipe-id="gourmet-hotdog" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Lunch</div>
+                        <h3>Gourmet Hotdog</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Elevated hotdog with premium toppings and artisan bun. A quick and satisfying meal that's anything but ordinary.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">380 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">16g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">32g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">20g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">2g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">8g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Gourmet Hotdog" 
+                               data-difficulty="Easy" 
+                               data-difficulty-class="easy" 
+                               data-servings="2" 
+                               data-ingredients="2 premium beef hotdog sausages;2 brioche hotdog buns;2 tbsp butter;1 small onion, caramelized;2 tbsp whole grain mustard;2 tbsp ketchup;1/4 cup sauerkraut;2 slices cheddar cheese;2 pickle spears;Fresh chives, chopped" 
+                               data-instructions="Heat a grill pan or skillet over medium heat.;Grill the hotdog sausages for 8-10 minutes, turning occasionally until evenly browned.;Slice the brioche buns and butter the inside. Toast them lightly in the pan until golden.;Caramelize the onions in a separate pan with a little oil over low heat for 10-12 minutes.;Warm the sauerkraut in a small saucepan.;Place the grilled sausages in the toasted buns.;Top with caramelized onions, sauerkraut, and cheese slices.;Add mustard and ketchup to taste.;Garnish with chopped chives and serve with pickle spears on the side.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="gourmet-hotdog" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Shawarma Recipe Card -->
+                <div class="recipe-card" data-category="dinner">
+                    <div class="recipe-image">
+                        <img src="images/Shawarma.jpg" alt="Chicken Shawarma">
+                        <div class="recipe-time">40 min</div>
+                        <button class="save-recipe" data-recipe-id="chicken-shawarma" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Dinner</div>
+                        <h3>Chicken Shawarma</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Medium</div>
+                        <p>Middle Eastern spiced chicken wrapped in warm pita with fresh vegetables and creamy tahini sauce. Aromatic and flavorful.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">485 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">28g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">42g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">20g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">4g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Chicken Shawarma" 
+                               data-difficulty="Medium" 
+                               data-difficulty-class="medium" 
+                               data-servings="4" 
+                               data-ingredients="2 lbs chicken thighs, boneless and skinless;4 pita breads;2 tbsp olive oil;2 tsp ground cumin;2 tsp paprika;1 tsp turmeric;1 tsp coriander;1/2 tsp cinnamon;1/4 tsp cayenne pepper;4 cloves garlic, minced;1 lemon, juiced;Salt and pepper to taste;1 cucumber, diced;2 tomatoes, diced;1/2 red onion, thinly sliced;1/4 cup tahini;2 tbsp yogurt;Fresh parsley, chopped" 
+                               data-instructions="Mix olive oil, cumin, paprika, turmeric, coriander, cinnamon, cayenne, garlic, lemon juice, salt, and pepper in a bowl.;Marinate chicken thighs in the spice mixture for at least 30 minutes or overnight.;Heat a grill pan or skillet over medium-high heat.;Cook chicken for 6-7 minutes per side until fully cooked (165°F internal temperature).;Let chicken rest for 5 minutes, then slice into strips.;Warm pita breads in a dry pan or microwave.;Mix tahini with yogurt and a splash of water to make a smooth sauce.;Prepare vegetables - dice cucumber and tomatoes, slice onion.;Fill each pita with sliced chicken, vegetables, and tahini sauce.;Garnish with fresh parsley and serve immediately.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="chicken-shawarma" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Hamburger Recipe Card -->
+                <div class="recipe-card" data-category="lunch">
+                    <div class="recipe-image">
+                        <img src="images/Hamburger.jpg" alt="Classic Hamburger">
+                        <div class="recipe-time">20 min</div>
+                        <button class="save-recipe" data-recipe-id="classic-hamburger" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Lunch</div>
+                        <h3>Classic Hamburger</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Juicy beef patty with fresh toppings and special sauce in a toasted bun. The ultimate comfort food done right.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">485 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">25g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">35g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">24g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">2g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">6g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Classic Hamburger" 
+                               data-difficulty="Easy" 
+                               data-difficulty-class="easy" 
+                               data-servings="4" 
+                               data-ingredients="1.5 lbs ground beef (80/20);4 hamburger buns;4 slices cheddar cheese;1 large tomato, sliced;1 small onion, sliced;4 lettuce leaves;4 pickle slices;2 tbsp mayonnaise;1 tbsp ketchup;1 tbsp mustard;1 tbsp butter;Salt and pepper to taste;1 tsp garlic powder;1 tsp onion powder" 
+                               data-instructions="Divide ground beef into 4 equal portions and shape into patties slightly larger than the buns.;Season both sides with salt, pepper, garlic powder, and onion powder.;Heat a grill pan or skillet over medium-high heat.;Cook patties for 4-5 minutes per side for medium doneness.;Add cheese slices in the last minute of cooking to melt.;Toast the hamburger buns with butter until golden.;Mix mayonnaise, ketchup, and mustard for the special sauce.;Assemble burgers: bottom bun, sauce, lettuce, patty with cheese, tomato, onion, pickles, more sauce, and top bun.;Serve immediately with fries or chips.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="classic-hamburger" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Chicken Pie Recipe Card -->
+                <div class="recipe-card" data-category="lunch">
+                    <div class="recipe-image">
+                        <img src="images/Chicken Pie.jpg" alt="Chicken Pie">
+                        <div class="recipe-time">60 min</div>
+                        <button class="save-recipe" data-recipe-id="chicken-pie" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Lunch</div>
+                        <h3>Chicken Pie</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Medium</div>
+                        <p>Hearty chicken pie with tender chicken, vegetables, and creamy sauce wrapped in flaky pastry. A comforting meal perfect for family dinners.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">425 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">26g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">32g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">22g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">5g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Chicken Pie" 
+                               data-difficulty="Medium" 
+                               data-difficulty-class="medium" 
+                               data-servings="6" 
+                               data-ingredients="2 sheets puff pastry (thawed);3 cups cooked chicken, diced;2 medium potatoes, diced;1 large carrot, diced;1 cup frozen peas;1 medium onion, diced;3 cloves garlic, minced;3 tbsp butter;3 tbsp all-purpose flour;2 cups chicken broth;1/2 cup heavy cream;2 tsp dried thyme;1 tsp dried rosemary;1 bay leaf;Salt and pepper to taste;1 egg, beaten (for egg wash);2 tbsp olive oil" 
+                               data-instructions="Preheat oven to 425°F (220°C). Grease a 9-inch pie dish.;Heat olive oil in a large skillet over medium heat. Sauté onion until softened, about 5 minutes.;Add garlic, diced potatoes, and carrots. Cook for 8-10 minutes until vegetables start to soften.;Add butter to the pan. Once melted, sprinkle flour over vegetables and stir for 1 minute.;Gradually add chicken broth, stirring constantly to prevent lumps. Add cream, thyme, rosemary, and bay leaf.;Simmer for 10-15 minutes until sauce thickens and vegetables are tender.;Stir in diced chicken and peas. Season with salt and pepper. Remove bay leaf.;Line pie dish with one sheet of puff pastry. Pour chicken mixture into the pastry-lined dish.;Cover with second pastry sheet. Trim excess and crimp edges to seal.;Cut several slits in top crust for steam vents. Brush with beaten egg.;Bake for 25-30 minutes until crust is golden brown and filling is bubbling.;Let cool for 10 minutes before serving.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="chicken-pie" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Meat Pie Recipe Card -->
+                <div class="recipe-card" data-category="lunch">
+                    <div class="recipe-image">
+                        <img src="images/Meat Pie.jpg" alt="Meat Pie">
+                        <div class="recipe-time">50 min</div>
+                        <button class="save-recipe" data-recipe-id="meat-pie" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Lunch</div>
+                        <h3>Meat Pie</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Medium</div>
+                        <p>Savory meat pie filled with seasoned ground beef and vegetables in a golden, flaky pastry crust. A satisfying handheld meal.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">420 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">22g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">32g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">22g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">4g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Meat Pie" 
+                               data-difficulty="Medium" 
+                               data-difficulty-class="medium" 
+                               data-servings="8" 
+                               data-ingredients="2 sheets shortcrust pastry;1 lb ground beef (80/20);1 medium onion, finely diced;2 cloves garlic, minced;1 medium carrot, finely diced;1 medium potato, finely diced;2 tbsp tomato paste;1 cup beef broth;1 tsp Worcestershire sauce;1 tsp dried thyme;1/2 tsp dried oregano;1/2 tsp paprika;1/4 tsp ground nutmeg;Salt and pepper to taste;1 egg, beaten (for egg wash);2 tbsp vegetable oil" 
+                               data-instructions="Preheat oven to 400°F (200°C). Grease 8 individual pie tins or one large pie dish.;Heat oil in a large skillet over medium-high heat. Add ground beef and cook until browned, breaking it up as it cooks.;Add onion, garlic, carrot, and potato. Cook for 8-10 minutes until vegetables soften.;Stir in tomato paste and cook for 1 minute. Add beef broth, Worcestershire sauce, thyme, oregano, paprika, and nutmeg.;Season with salt and pepper. Simmer for 15-20 minutes until liquid reduces and mixture thickens.;Let filling cool slightly while preparing pastry.;Roll out pastry and cut circles to fit your pie tins (bottom and top pieces).;Line pie tins with pastry circles. Fill with meat mixture.;Cover with pastry tops and crimp edges to seal. Cut small slits for steam vents.;Brush tops with beaten egg for golden color.;Bake for 20-25 minutes until pastry is golden brown and crispy.;Cool for 5 minutes before serving. Serve hot.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="meat-pie" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rainbow Buddha Bowl Recipe Card -->
+                <div class="recipe-card" data-category="lunch">
+                    <div class="recipe-image">
+                        <img src="images/Rainbow Buddha Bowl.jpg" alt="Rainbow Buddha Bowl">
+                        <div class="recipe-time">30 min</div>
+                        <button class="save-recipe" data-recipe-id="rainbow-buddha-bowl" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Lunch</div>
+                        <h3>Rainbow Buddha Bowl</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Vibrant and nutritious Buddha bowl packed with colorful vegetables, quinoa, and tahini dressing. A complete meal that nourishes body and soul.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">450 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">58g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">12g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">14g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Rainbow Buddha Bowl" 
+                               data-difficulty="Easy" 
+                               data-difficulty-class="easy" 
+                               data-servings="2" 
+                               data-ingredients="1 cup cooked quinoa;1 sweet potato, cubed and roasted;1 cup chickpeas, roasted;2 cups mixed greens (spinach, arugula);1 avocado, sliced;1/2 cup red cabbage, shredded;1/4 cup pomegranate seeds;1 small cucumber, diced;1/4 cup shredded carrots;2 tbsp olive oil;Salt and pepper to taste;For tahini dressing: 3 tbsp tahini;2 tbsp lemon juice;1 tbsp maple syrup;2-3 tbsp water;1 clove garlic, minced;Pinch of salt" 
+                               data-instructions="Preheat oven to 400°F (200°C).;Cut sweet potato into cubes, toss with 1 tbsp olive oil, salt, and pepper. Roast for 25-30 minutes until tender.;Drain and rinse chickpeas, pat dry. Toss with remaining olive oil and seasonings, roast for 15-20 minutes until crispy.;Cook quinoa according to package instructions and let cool.;Prepare tahini dressing by whisking together tahini, lemon juice, maple syrup, minced garlic, and salt. Add water gradually until desired consistency.;Prepare all vegetables - slice avocado, shred cabbage, dice cucumber, shred carrots.;In serving bowls, arrange mixed greens as the base.;Top with quinoa, roasted sweet potato, crispy chickpeas, avocado, cabbage, cucumber, and carrots in colorful sections.;Sprinkle with pomegranate seeds for extra color and crunch.;Drizzle with tahini dressing just before serving.;Serve immediately and enjoy your colorful, nutritious Buddha bowl!">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="rainbow-buddha-bowl" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- No-Bake Energy Balls Recipe Card -->
+                <div class="recipe-card" data-category="snacks">
+                    <div class="recipe-image">
+                        <img src="images/No-Bake Energy Balls.jpg" alt="No-Bake Energy Balls">
+                        <div class="recipe-time">10 min</div>
+                        <button class="save-recipe" data-recipe-id="energy-balls" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Snacks</div>
+                        <h3>No-Bake Energy Balls</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Medium</div>
+                        <p>Perfect on-the-go snack made with oats, nuts, and dates. Naturally sweetened and packed with energy.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">135 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">7g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">12g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="No-Bake Energy Balls" 
+                               data-difficulty="Medium" 
+                               data-difficulty-class="medium" 
+                               data-servings="12" 
+                               data-ingredients="1 cup pitted dates;1/2 cup raw almonds;1/2 cup rolled oats;2 tbsp chia seeds;2 tbsp honey;1 tsp vanilla extract;1/4 tsp salt;1/4 cup shredded coconut (optional);2 tbsp mini chocolate chips (optional)" 
+                               data-instructions="Soak dates in warm water for 10 minutes to soften them.;In a food processor, pulse almonds until finely chopped.;Add soaked dates, oats, chia seeds, honey, vanilla, and salt. Process until mixture comes together.;Transfer to a bowl and mix in coconut and chocolate chips if using.;Roll mixture into 12 small balls (about 1 tablespoon each).;Place on a baking sheet and refrigerate for 30 minutes to firm up.;Store in an airtight container in the refrigerator for up to 1 week.;Enjoy as a healthy snack or pre-workout energy boost!">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="energy-balls" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mixed Nuts & Dried Fruits Recipe Card -->
+                <div class="recipe-card" data-category="snacks">
+                    <div class="recipe-image">
+                        <img src="images/Mixed Nuts & Dried Fruits.jpg" alt="Mixed Nuts & Dried Fruits">
+                        <div class="recipe-time">5 min</div>
+                        <button class="save-recipe" data-recipe-id="mixed-nuts-dried-fruits" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Snacks</div>
+                        <h3>Mixed Nuts & Dried Fruits</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Nutritious trail mix combining crunchy nuts with sweet dried fruits. Perfect for on-the-go snacking or post-workout fuel.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">385 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">22g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">28g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">2g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">8g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Mixed Nuts & Dried Fruits" 
+                               data-difficulty="Easy" 
+                               data-difficulty-class="easy" 
+                               data-servings="8" 
+                               data-ingredients="1 cup raw almonds;1/2 cup raw walnuts;1/2 cup raw cashews;1/4 cup pumpkin seeds;1/4 cup sunflower seeds;1/2 cup dried cranberries;1/3 cup dried apricots, chopped;1/4 cup raisins;2 tbsp dried coconut flakes;1 tsp sea salt;1/2 tsp cinnamon (optional)" 
+                               data-instructions="Preheat oven to 350°F (175°C) if you want to toast the nuts for extra flavor.;If toasting: Spread almonds, walnuts, and cashews on a baking sheet. Toast for 8-10 minutes until lightly golden. Let cool completely.;In a large bowl, combine all nuts and seeds.;Add dried cranberries, chopped apricots, and raisins to the nut mixture.;Sprinkle with coconut flakes, sea salt, and cinnamon if using.;Mix everything together until evenly distributed.;Taste and adjust seasoning if needed.;Store in an airtight container for up to 2 weeks.;Portion into small bags or containers for grab-and-go snacking.;Enjoy as a healthy snack between meals or during outdoor activities.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="mixed-nuts-dried-fruits" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Popcorn Recipe Card -->
+                <div class="recipe-card" data-category="snacks">
+                    <div class="recipe-image">
+                        <img src="images/Popcorn.jpg" alt="Homemade Popcorn">
+                        <div class="recipe-time">10 min</div>
+                        <button class="save-recipe" data-recipe-id="homemade-popcorn" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Snacks</div>
+                        <h3>Homemade Popcorn</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Easy</div>
+                        <p>Fresh, fluffy popcorn made from scratch with customizable seasonings. A healthier alternative to store-bought versions.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">125 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">5g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">3g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">0g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Homemade Popcorn" 
+                               data-difficulty="Easy" 
+                               data-difficulty-class="easy" 
+                               data-servings="4" 
+                               data-ingredients="1/2 cup popcorn kernels;2 tbsp vegetable oil or coconut oil;1 tsp salt;Optional seasonings: 2 tbsp butter, melted;1 tsp garlic powder;1/2 tsp paprika;1/4 cup parmesan cheese, grated;2 tbsp nutritional yeast;1 tsp chili powder;1/2 tsp cumin" 
+                               data-instructions="Heat oil in a large, heavy-bottomed pot with a tight-fitting lid over medium-high heat.;Add 3-4 popcorn kernels to test the oil temperature. When they pop, the oil is ready.;Add the remaining kernels in an even layer. Cover the pot immediately.;Shake the pot gently to distribute kernels evenly. Keep the lid slightly ajar to allow steam to escape.;As kernels start popping, shake the pot occasionally to prevent burning.;When popping slows to 2-3 seconds between pops, remove from heat.;Let sit for 30 seconds to allow any remaining kernels to pop.;Remove lid carefully, away from your face to avoid steam.;Season immediately with salt while popcorn is still warm.;For butter popcorn: drizzle melted butter and toss to coat evenly.;For other seasonings: sprinkle desired spices and toss well.;Serve immediately in bowls and enjoy your fresh homemade popcorn!">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="homemade-popcorn" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Ice Cream Recipe Card -->
+                <div class="recipe-card" data-category="desserts">
+                    <div class="recipe-image">
+                        <img src="images/ice cream.jpg" alt="Homemade Vanilla Ice Cream">
+                        <div class="recipe-time">4 hours</div>
+                        <button class="save-recipe" data-recipe-id="homemade-ice-cream" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                        </button>
+                    </div>
+                    <div class="recipe-content">
+                        <div class="recipe-category">Desserts</div>
+                        <h3>Homemade Vanilla Ice Cream</h3>
+                        <div class="recipe-difficulty"><i class="fas fa-signal"></i> Medium</div>
+                        <p>Creamy, rich vanilla ice cream made from scratch. A classic dessert that's perfect for any occasion and customizable with your favorite mix-ins.</p>
+                        <div class="nutrition-info">
+                            <div class="nutrition-header">
+                                <span>Nutrition Information</span>
+                                <i class="fas fa-chevron-down"></i>
+                            </div>
+                            <div class="nutrition-details">
+                                <div class="nutrition-item">
+                                    <span>Calories</span>
+                                    <span class="nutrition-value">425 kcal</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Protein</span>
+                                    <span class="nutrition-value">18g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Carbs</span>
+                                    <span class="nutrition-value">35g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fat</span>
+                                    <span class="nutrition-value">22g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Fiber</span>
+                                    <span class="nutrition-value">2g</span>
+                                </div>
+                                <div class="nutrition-item">
+                                    <span>Sugar</span>
+                                    <span class="nutrition-value">8g</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="recipe-actions">
+                            <a href="#" class="read-more view-recipe-link" 
+                               data-title="Homemade Vanilla Ice Cream" 
+                               data-difficulty="Medium" 
+                               data-difficulty-class="medium" 
+                               data-servings="8" 
+                               data-ingredients="2 cups heavy cream;1 cup whole milk;3/4 cup granulated sugar;6 large egg yolks;2 tsp pure vanilla extract;1/4 tsp salt;Optional mix-ins: 1/2 cup chocolate chips;1/2 cup crushed cookies;1/4 cup caramel sauce;Fresh fruit pieces" 
+                               data-instructions="In a medium saucepan, combine cream and milk. Heat over medium heat until it just begins to simmer (small bubbles around edges).;In a separate bowl, whisk egg yolks and sugar until pale and thick, about 2-3 minutes.;Slowly pour about 1/2 cup of the hot cream mixture into the egg yolks, whisking constantly to temper the eggs.;Pour the egg mixture back into the saucepan with remaining cream, whisking constantly.;Cook over medium-low heat, stirring constantly with a wooden spoon, until mixture coats the back of the spoon (170°F).;Remove from heat and stir in vanilla extract and salt.;Strain mixture through fine-mesh sieve to remove any lumps. Cover and refrigerate for at least 2 hours or overnight.;Churn in ice cream maker according to manufacturer's instructions (usually 20-25 minutes).;If adding mix-ins, fold them in during the last 2-3 minutes of churning.;Transfer to an airtight container and freeze for at least 2 hours for firmer texture.;Scoop and serve in bowls or cones. Store covered in freezer for up to 1 month.">
+                                View Recipe <i class="fas fa-arrow-right"></i>
+                            </a>
+                            <button class="print-recipe" data-recipe-id="homemade-ice-cream" aria-label="Print recipe">
+                                <i class="fas fa-print"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="pagination"></div>
+        </div>
+    </section>
+
+    <!-- Nutrition Tips -->
+    <section class="nutrition-tips">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nutrition Tips & Advice</h2>
+                <p>Expert advice to help you make healthier choices</p>
+            </div>
+            <div class="tips-grid">
+                <article class="tip-card">
+                    <div class="tip-author" style="display:flex;align-items:center;gap:0.7em;margin-bottom:1em;">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Author" style="width:36px;height:36px;border-radius:50%;object-fit:cover;">
+                        <div>
+                            <div style="font-weight:600;">Dr. John Smith</div>
+                            <div style="font-size:0.9em;color:#888;">April 2025</div>
+                        </div>
+                    </div>
+                    <div class="tip-icon">
+                        <i class="fas fa-apple-alt"></i>
+                    </div>
+                    <h3>Understanding Nutrition Facts</h3>
+                    <div class="tip-content">
+                        <p>Learn how to read and understand nutrition labels to make informed food choices. Discover what each nutrient means for your health and how to balance your daily intake.</p>
+                        <ul>
+                            <li>Decoding serving sizes</li>
+                            <li>Essential vitamins & minerals</li>
+                            <li>Macronutrient balance</li>
+                            <li>Understanding % Daily Value</li>
+                        </ul>
+                        <div class="expanded-content">
+                            <h4>Breaking Down the Label</h4>
+                            <p>Nutrition labels provide valuable information about the food's nutritional content. The serving size is the first thing to check, as all the information on the label is based on this amount. Pay attention to both the serving size and the number of servings per container.</p>
+                            
+                            <h4>Key Nutrients to Watch</h4>
+                            <ul>
+                                <li><strong>Fiber:</strong> Aim for at least 25-30g daily from whole foods</li>
+                                <li><strong>Added Sugars:</strong> Limit to less than 10% of daily calories</li>
+                                <li><strong>Sodium:</strong> Keep under 2,300mg per day (about 1 tsp of salt)</li>
+                                <li><strong>Healthy Fats:</strong> Look for foods with more unsaturated than saturated fats</li>
+                            </ul>
+                            
+                            <h4>Understanding Ingredients</h4>
+                            <p>Ingredients are listed in descending order by weight. Be cautious of foods where sugar or unhealthy fats appear among the first few ingredients. Look for whole, recognizable ingredients and beware of artificial additives and preservatives.</p>
+                        </div>
+                        <div class="tip-share" style="margin-top:1em;display:flex;gap:1em;align-items:center;">
+                            <span style="font-size:0.95em;color:#888;">Share:</span>
+                            <a href="https://www.facebook.com/sharer/sharer.php?u=https://example.com/nutrition-facts" target="_blank" aria-label="Share on Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://twitter.com/intent/tweet?url=https://example.com/nutrition-facts" target="_blank" aria-label="Share on Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="https://wa.me/?text=https://example.com/nutrition-facts" target="_blank" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tip-card">
+                    <div class="tip-author" style="display:flex;align-items:center;gap:0.7em;margin-bottom:1em;">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Author" style="width:36px;height:36px;border-radius:50%;object-fit:cover;">
+                        <div>
+                            <div style="font-weight:600;">Dr. Emily Lee</div>
+                            <div style="font-size:0.9em;color:#888;">March 2025</div>
+                        </div>
+                    </div>
+                    <div class="tip-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Health Benefits</h3>
+                    <div class="tip-content">
+                        <p>Discover how proper nutrition can improve your overall health and help prevent chronic diseases. Small changes can lead to significant health benefits.</p>
+                        <ul>
+                            <li>Boosting immunity</li>
+                            <li>Improving heart health</li>
+                            <li>Enhancing mental clarity</li>
+                            <li>Supporting gut health</li>
+                        </ul>
+                        <div class="expanded-content">
+                            <h4>Nutrition's Role in Disease Prevention</h4>
+                            <p>A balanced diet rich in fruits, vegetables, whole grains, and lean proteins can significantly reduce the risk of chronic diseases. Antioxidants in colorful produce combat oxidative stress, while fiber supports digestive health and helps regulate blood sugar levels.</p>
+                            
+                            <h4>Key Health Benefits</h4>
+                            <ul>
+                                <li><strong>Heart Health:</strong> Omega-3 fatty acids and fiber help lower cholesterol and blood pressure</li>
+                                <li><strong>Brain Function:</strong> Healthy fats and antioxidants support cognitive function</li>
+                                <li><strong>Gut Health:</strong> Probiotics and prebiotic fiber promote a healthy microbiome</li>
+                                <li><strong>Energy Levels:</strong> Balanced macronutrients provide sustained energy</li>
+                            </ul>
+                            
+                            <h4>Making Lasting Changes</h4>
+                            <p>Start with small, sustainable changes like adding one extra serving of vegetables to each meal or swapping refined grains for whole grains. Consistency is more important than perfection when building healthy eating habits.</p>
+                        </div>
+
+                        <div class="tip-share" style="margin-top:1em;display:flex;gap:1em;align-items:center;">
+                            <span style="font-size:0.95em;color:#888;">Share:</span>
+                            <a href="https://www.facebook.com/sharer/sharer.php?u=https://example.com/health-benefits" target="_blank" aria-label="Share on Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://twitter.com/intent/tweet?url=https://example.com/health-benefits" target="_blank" aria-label="Share on Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="https://wa.me/?text=https://example.com/health-benefits" target="_blank" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tip-card">
+                    <div class="tip-author" style="display:flex;align-items:center;gap:0.7em;margin-bottom:1em;">
+                        <img src="https://randomuser.me/api/portraits/men/65.jpg" alt="Author" style="width:36px;height:36px;border-radius:50%;object-fit:cover;">
+                        <div>
+                            <div style="font-weight:600;">Dr. Alex Kim</div>
+                            <div style="font-size:0.9em;color:#888;">February 2025</div>
+                        </div>
+                    </div>
+                    <div class="tip-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Dietary Information</h3>
+                    <div class="tip-content">
+                        <p>Navigate different dietary needs and preferences with our comprehensive guides on various eating patterns and nutritional requirements.</p>
+                        <ul>
+                            <li>Plant-based diets</li>
+                            <li>Gluten-free living</li>
+                            <li>Low-carb alternatives</li>
+                            <li>Allergen-friendly options</li>
+                        </ul>
+                        <div class="expanded-content">
+                            <h4>Choosing the Right Diet for You</h4>
+                            <p>There's no one-size-fits-all approach to nutrition. The best diet is one that meets your nutritional needs, fits your lifestyle, and is sustainable long-term. Consider your health goals, food preferences, and any medical conditions when choosing an eating pattern.</p>
+                            
+                            <h4>Popular Dietary Approaches</h4>
+                            <ul>
+                                <li><strong>Mediterranean:</strong> Emphasizes fruits, vegetables, whole grains, and healthy fats</li>
+                                <li><strong>Plant-Based:</strong> Focuses on foods from plant sources with limited animal products</li>
+                                <li><strong>Low-Carb/Keto:</strong> Reduces carbohydrates to promote fat burning</li>
+                                <li><strong>DASH:</strong> Designed to prevent and lower high blood pressure</li>
+                            </ul>
+                            
+                            <h4>Special Dietary Needs</h4>
+                            <p>For food allergies, intolerances, or medical conditions like diabetes, working with a registered dietitian can help ensure you meet your nutritional needs while managing your condition. Always consult healthcare professionals before making significant dietary changes.</p>
+                        </div>
+
+                        <div class="tip-share" style="margin-top:1em;display:flex;gap:1em;align-items:center;">
+                            <span style="font-size:0.95em;color:#888;">Share:</span>
+                            <a href="https://www.facebook.com/sharer/sharer.php?u=https://example.com/dietary-info" target="_blank" aria-label="Share on Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://twitter.com/intent/tweet?url=https://example.com/dietary-info" target="_blank" aria-label="Share on Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="https://wa.me/?text=https://example.com/dietary-info" target="_blank" aria-label="Share on WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        </div>
+                    </div>
+                    <button class="read-more-btn" aria-expanded="false">
+                        <span class="btn-text">Read More</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </button>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lifestyle Articles -->
+    <section class="lifestyle-articles">
+        <div class="container">
+            <div class="section-header">
+                <h2>Lifestyle & Articles</h2>
+                <p>Explore our collection of healthy living articles and tips</p>
+            </div>
+            <div class="articles-controls" style="display:flex;gap:1em;align-items:center;margin-bottom:1.5em;flex-wrap:wrap;">
+                <div class="search-container" style="flex:1;min-width:200px;position:relative;">
+                    <input type="text" class="articles-search" placeholder="Try searching: nutrition, yoga, sleep, vitamins..." style="width:100%;">
+                    <div class="search-suggestions" style="display:none;position:absolute;top:100%;left:0;right:0;background:white;border:1px solid #ddd;border-top:none;border-radius:0 0 8px 8px;box-shadow:0 4px 12px rgba(0,0,0,0.1);z-index:10;">
+                        <div class="suggestions-header" style="padding:0.75rem 1rem;background:#f8f9fa;font-weight:600;color:var(--text);border-bottom:1px solid #eee;">
+                            Popular Searches
+                        </div>
+                        <div class="suggestion-item" data-search="nutrition" style="padding:0.5rem 1rem;cursor:pointer;border-bottom:1px solid #f0f0f0;">
+                            <i class="fas fa-search" style="color:var(--text-muted);margin-right:0.5rem;"></i>
+                            nutrition tips
+                        </div>
+                        <div class="suggestion-item" data-search="yoga" style="padding:0.5rem 1rem;cursor:pointer;border-bottom:1px solid #f0f0f0;">
+                            <i class="fas fa-search" style="color:var(--text-muted);margin-right:0.5rem;"></i>
+                            yoga for beginners
+                        </div>
+                        <div class="suggestion-item" data-search="sleep" style="padding:0.5rem 1rem;cursor:pointer;border-bottom:1px solid #f0f0f0;">
+                            <i class="fas fa-search" style="color:var(--text-muted);margin-right:0.5rem;"></i>
+                            sleep quality
+                        </div>
+                        <div class="suggestion-item" data-search="healthy" style="padding:0.5rem 1rem;cursor:pointer;border-bottom:1px solid #f0f0f0;">
+                            <i class="fas fa-search" style="color:var(--text-muted);margin-right:0.5rem;"></i>
+                            healthy lifestyle
+                        </div>
+                        <div class="suggestion-item" data-search="vitamins" style="padding:0.5rem 1rem;cursor:pointer;">
+                            <i class="fas fa-search" style="color:var(--text-muted);margin-right:0.5rem;"></i>
+                            vitamins and minerals
+                        </div>
+                    </div>
+                </div>
+                <div class="sort-controls" style="display:flex;align-items:center;gap:0.5em;">
+                    <label for="sort-select" style="font-weight:500;color:var(--text);">Sort by:</label>
+                    <select id="sort-select" class="sort-select" style="padding:0.5rem;border:1px solid #ddd;border-radius:4px;background:white;">
+                        <option value="newest">Newest First</option>
+                        <option value="oldest">Oldest First</option>
+                        <option value="popular">Most Popular</option>
+                        <option value="alphabetical">A-Z</option>
+                        <option value="category">Category</option>
+                        <option value="read-time">Read Time</option>
+                    </select>
+                </div>
+            </div>
+            
+            <!-- Quick Search Tags -->
+            <div class="quick-search-tags" style="margin-bottom:1.5rem;">
+                <span style="font-size:0.9rem;color:var(--text-muted);margin-right:1rem;">Quick searches:</span>
+                <button class="search-tag" data-search="nutrition" style="background:#e8f5e9;color:var(--primary);border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;margin:0.2rem;cursor:pointer;transition:all 0.2s ease;">
+                    Nutrition
+                </button>
+                <button class="search-tag" data-search="fitness" style="background:#e3f2fd;color:#1976d2;border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;margin:0.2rem;cursor:pointer;transition:all 0.2s ease;">
+                    Fitness
+                </button>
+                <button class="search-tag" data-search="wellness" style="background:#f3e5f5;color:#7b1fa2;border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;margin:0.2rem;cursor:pointer;transition:all 0.2s ease;">
+                    Wellness
+                </button>
+                <button class="search-tag" data-search="healthy fats" style="background:#fff3e0;color:#f57c00;border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;margin:0.2rem;cursor:pointer;transition:all 0.2s ease;">
+                    Healthy Fats
+                </button>
+                <button class="search-tag" data-search="sleep" style="background:#e8eaf6;color:#3f51b5;border:none;padding:0.3rem 0.8rem;border-radius:20px;font-size:0.85rem;margin:0.2rem;cursor:pointer;transition:all 0.2s ease;">
+                    Sleep Tips
+                </button>
+            </div>
+            <!-- Categories -->
+            <div class="article-categories">
+                <button class="category-btn active" data-category="all">All Articles</button>
+                <button class="category-btn" data-category="nutrition">Nutrition</button>
+                <button class="category-btn" data-category="fitness">Fitness</button>
+                <button class="category-btn" data-category="wellness">Wellness</button>
+                <button class="category-btn" data-category="recipes">Recipes</button>
+            </div>
+            
+            <!-- Articles Grid -->
+            <div class="articles-grid">
+                <!-- Article 1 -->
+                <article class="article-card" data-category="nutrition" data-article-id="healthy-fats" data-popularity="95" data-date="1747526400000" data-read-time="4">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Healthy Fats">
+                        <span class="article-category">Nutrition</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-date"><i class="far fa-calendar"></i> May 15, 2025</span>
+                            <span class="article-read-time"><i class="far fa-clock"></i> 4 min read</span>
+                        </div>
+                        <h3>The Truth About Healthy Fats</h3>
+                        <div class="article-author">
+                            <img src="https://randomuser.me/api/portraits/men/45.jpg" alt="Author">
+                            <span>Chris Evans</span>
+                            <span class="article-date"><i class="far fa-calendar-alt"></i> May 15, 2025</span>
+                        </div>
+                        <p>Learn which fats are good for you and how to include them in your diet for better health.</p>
+                        <a href="javascript:void(0)" class="read-article">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="article-card" data-category="fitness" data-article-id="yoga-beginners" data-popularity="87" data-date="1746230400000" data-read-time="6">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1517960413843-0aee8e2d471c?auto=format&fit=crop&w=600&q=80" alt="Yoga">
+                        <span class="article-category">Fitness</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-date"><i class="far fa-calendar"></i> May 1, 2025</span>
+                            <span class="article-read-time"><i class="far fa-clock"></i> 6 min read</span>
+                        </div>
+                        <h3>Yoga for Beginners: Getting Started</h3>
+                        <div class="article-author">
+                            <img src="https://randomuser.me/api/portraits/women/55.jpg" alt="Author">
+                            <span>Linda Park</span>
+                            <span class="article-date"><i class="far fa-calendar-alt"></i> May 1, 2025</span>
+                        </div>
+                        <p>Discover the basics of yoga and how to start your own practice at home or in a studio.</p>
+                        <a href="javascript:void(0)" class="read-article">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="article-card" data-category="wellness" data-article-id="sleep-quality" data-popularity="92" data-date="1745020800000" data-read-time="5">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=600&q=80" alt="Sleep">
+                        <span class="article-category">Wellness</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-date"><i class="far fa-calendar"></i> April 20, 2025</span>
+                            <span class="article-read-time"><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3>How to Improve Your Sleep Quality</h3>
+                        <div class="article-author">
+                            <img src="https://randomuser.me/api/portraits/men/77.jpg" alt="Author">
+                            <span>Michael Brown</span>
+                            <span class="article-date"><i class="far fa-calendar-alt"></i> April 20, 2025</span>
+                        </div>
+                        <p>Tips and tricks for getting better sleep and waking up refreshed every day.</p>
+                        <a href="javascript:void(0)" class="read-article">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="article-card" data-category="recipes" data-article-id="smoothie-bowl" data-popularity="78" data-date="1743811200000" data-read-time="3">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80" alt="Smoothie">
+                        <span class="article-category">Recipes</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-date"><i class="far fa-calendar"></i> April 10, 2025</span>
+                            <span class="article-read-time"><i class="far fa-clock"></i> 3 min read</span>
+                        </div>
+                        <h3>Green Smoothie Bowl Recipe</h3>
+                        <div class="article-author">
+                            <img src="https://randomuser.me/api/portraits/women/88.jpg" alt="Author">
+                            <span>Sarah Green</span>
+                            <span class="article-date"><i class="far fa-calendar-alt"></i> April 10, 2025</span>
+                        </div>
+                        <p>This vibrant smoothie bowl is packed with nutrients and flavor for a healthy breakfast.</p>
+                        <a href="javascript:void(0)" class="read-article">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="article-card" data-category="nutrition" data-article-id="vitamins-health" data-popularity="83" data-date="1743206400000" data-read-time="4">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1465101046530-73398c7f28ca?auto=format&fit=crop&w=600&q=80" alt="Vitamins">
+                        <span class="article-category">Nutrition</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-date"><i class="far fa-calendar"></i> March 30, 2025</span>
+                            <span class="article-read-time"><i class="far fa-clock"></i> 4 min read</span>
+                        </div>
+                        <h3>Essential Vitamins for Everyday Health</h3>
+                        <div class="article-author">
+                            <img src="https://randomuser.me/api/portraits/men/23.jpg" alt="Author">
+                            <span>David Lee</span>
+                            <span class="article-date"><i class="far fa-calendar-alt"></i> March 30, 2025</span>
+                        </div>
+                        <p>Find out which vitamins your body needs and how to get them from your diet.</p>
+                        <a href="javascript:void(0)" class="read-article">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                <article class="article-card" data-category="wellness" data-article-id="staying-hydrated" data-popularity="89" data-date="1741910400000" data-read-time="5">
+                    <div class="article-image">
+                        <img src="https://images.unsplash.com/photo-1465101178521-c1a9136a3fd9?auto=format&fit=crop&w=600&q=80" alt="Hydration">
+                        <span class="article-category">Wellness</span>
+                    </div>
+                    <div class="article-content">
+                        <div class="article-meta">
+                            <span class="article-date"><i class="far fa-calendar"></i> March 15, 2025</span>
+                            <span class="article-read-time"><i class="far fa-clock"></i> 5 min read</span>
+                        </div>
+                        <h3>The Importance of Staying Hydrated</h3>
+                        <div class="article-author">
+                            <img src="https://randomuser.me/api/portraits/women/31.jpg" alt="Author">
+                            <span>Olivia White</span>
+                            <span class="article-date"><i class="far fa-calendar-alt"></i> March 15, 2025</span>
+                        </div>
+                        <p>Discover why hydration is key to your health and how to drink more water every day.</p>
+                        <a href="javascript:void(0)" class="read-article">Read Article <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            <div class="articles-pagination"></div>
+
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Get the Latest Recipes</h2>
+                <p>Subscribe to our newsletter for new recipes and cooking tips</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="index.html" class="footer-logo" style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 1.2rem; text-decoration: none; color: var(--text);">
+                        <span style="font-size: 1.5rem;">🥜</span>
+                        <span>Crunchy Delights</span>
+                    </a>
+                    <p>Delicious, healthy recipes made with love and the finest natural ingredients.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/crunchydelights" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/crunchydelights" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com/crunchydelights" aria-label="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://pinterest.com/crunchydelights" aria-label="Pinterest" target="_blank"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#features">Features</a></li>
+                        <li><a href="index.html#recipes">Recipes</a></li>
+                        <li><a href="blog.html">All Recipes</a></li>
+                        <li><a href="index.html#subscribe">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Recipe Resources</h3>
+                    <ul>
+                        <li><a href="index.html#subscribe">Newsletter</a></li>
+                        <li><a href="blog.html">Browse Recipes</a></li>
+                        <li><a href="blog.html">Cooking Tips</a></li>
+                        <li><a href="blog.html">Nutrition Guide</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="blog.html">🥣 Breakfast</a></li>
+                        <li><a href="blog.html">🥗 Lunch</a></li>
+                        <li><a href="blog.html">🍝 Dinner</a></li>
+                        <li><a href="blog.html">🥜 Snacks</a></li>
+                        <li><a href="blog.html">🍰 Desserts</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Crunchy Delights. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="backToTop" class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Add modal structure before the closing body tag -->
+    <div id="recipeModal" class="recipe-modal" style="display:none;">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <h2 id="modalTitle"></h2>
+        <div id="modalDifficulty"></div>
+        <div id="modalServings"></div>
+        <ul id="modalIngredients" class="ingredients-list"></ul>
+        <ol id="modalInstructions" class="instructions-list"></ol>
+      </div>
+    </div>
+
+    <!-- Article Modal -->
+    <div id="articleModal" class="article-modal" style="display:none;">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="article-modal-header">
+          <div class="article-category-badge" id="modalArticleCategory"></div>
+          <h2 id="modalArticleTitle"></h2>
+          <div class="article-meta">
+            <span id="modalArticleDate"></span>
+            <span id="modalArticleReadTime"></span>
+          </div>
+          <div class="article-author" id="modalArticleAuthor"></div>
+        </div>
+        <div class="article-modal-image">
+          <img id="modalArticleImage" alt="">
+        </div>
+        <div class="article-modal-content" id="modalArticleContent"></div>
+      </div>
+    </div>
+
+    <!-- Article Modal -->
+    <div id="articleModal" class="article-modal" style="display:none;">
+      <div class="modal-content">
+        <span class="close-modal">&times;</span>
+        <div class="article-modal-header">
+          <div class="article-category-badge" id="modalArticleCategory"></div>
+          <h2 id="modalArticleTitle"></h2>
+          <div class="article-meta">
+            <span id="modalArticleDate"></span>
+            <span id="modalArticleReadTime"></span>
+          </div>
+          <div class="article-author" id="modalArticleAuthor"></div>
+        </div>
+        <div class="article-modal-image">
+          <img id="modalArticleImage" alt="">
+        </div>
+        <div class="article-modal-content" id="modalArticleContent"></div>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="js/main.js"></script>
+    <script src="js/articles-search.js"></script>
+    <script src="js/recipes-search.js"></script>
+
+</body>
+</html>

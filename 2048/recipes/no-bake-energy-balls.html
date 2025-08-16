@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Perfect on-the-go snack made with oats, nuts, and dates. Naturally sweetened and packed with energy.">
+    <title>No-Bake Energy Balls | Crunchy Delights</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../css/main.css">
+    <link rel="stylesheet" href="../css/recipe-page.css">
+    
+    <!-- Ensure CSS Variables are Available -->
+    <style>
+        :root {
+            --primary: #4CAF50;
+            --primary-dark: #388E3C;
+            --text: #333333;
+            --dark: #333;
+            --text-muted: #666;
+            --white: #ffffff;
+        }
+        
+        /* Ensure recipe hero styling is applied */
+        .recipe-hero {
+            padding: 8rem 0 4rem;
+            background: linear-gradient(135deg, #f9fbf8 0%, #f0f7ed 100%);
+        }
+        
+        .recipe-hero-content {
+            display: grid;
+            grid-template-columns: 1.2fr 1fr;
+            gap: 3rem;
+            align-items: start;
+        }
+        
+        .recipe-info-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            position: sticky;
+            top: 100px;
+        }
+        
+        .recipe-title {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--dark);
+            margin-bottom: 1rem;
+            line-height: 1.3;
+        }
+        
+        @media (max-width: 1200px) {
+            .recipe-hero-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+            
+            .recipe-info-card {
+                position: static;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .recipe-hero {
+                padding: 6rem 0 2rem;
+            }
+            
+            .recipe-title {
+                font-size: 1.8rem;
+            }
+        }
+        
+        /* Additional stability fixes */
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        .recipe-category {
+            display: inline-block;
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            color: white;
+            font-size: 0.8rem;
+            font-weight: 700;
+            padding: 0.4rem 1rem;
+            border-radius: 50px;
+            margin-bottom: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .recipe-rating {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .stars {
+            color: #FFD700;
+            font-size: 1.1rem;
+        }
+        
+        .recipe-meta {
+            display: flex;
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--text-muted);
+            font-weight: 500;
+        }
+        
+        .meta-item i {
+            color: var(--primary);
+            font-size: 1rem;
+        }
+        
+        /* Text border fixes for better readability */
+        .ingredient-text,
+        .step-text {
+            text-shadow: none;
+            border: none;
+            outline: none;
+            background: transparent;
+        }
+        
+        .ingredient-item label,
+        .instruction-step label {
+            cursor: pointer;
+            display: flex;
+            align-items: flex-start;
+            gap: 0.75rem;
+            padding: 0.75rem;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            border: 1px solid transparent;
+        }
+        
+        .ingredient-item label:hover,
+        .instruction-step label:hover {
+            background: rgba(76, 175, 80, 0.05);
+            border-color: rgba(76, 175, 80, 0.2);
+        }
+        
+        .ingredient-checkbox:checked + label,
+        .step-checkbox:checked + label {
+            background: rgba(76, 175, 80, 0.1);
+            border-color: var(--primary);
+            text-decoration: line-through;
+            opacity: 0.7;
+        }
+        
+        .ingredient-amount {
+            font-weight: 600;
+            color: var(--primary);
+            min-width: 60px;
+        }
+        
+        .ingredient-name {
+            color: var(--text);
+            font-weight: 500;
+        }
+        
+        .step-content {
+            flex: 1;
+        }
+        
+        .step-text {
+            color: var(--text);
+            font-weight: 500;
+            line-height: 1.6;
+        }
+        
+        /* Remove any unwanted borders or outlines */
+        input[type="checkbox"] {
+            border: 2px solid #ddd;
+            border-radius: 4px;
+            width: 18px;
+            height: 18px;
+            margin: 0;
+            cursor: pointer;
+        }
+        
+        input[type="checkbox"]:checked {
+            background-color: var(--primary);
+            border-color: var(--primary);
+        }
+        
+        /* Clean up any text styling issues */
+        .ingredients-list,
+        .instructions-list {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .ingredient-item,
+        .instruction-step {
+            margin-bottom: 0.5rem;
+        }
+        
+        .instruction-step {
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            counter-increment: step-counter;
+        }
+        
+        .step-number::before {
+            content: counter(step-counter);
+            background: var(--primary);
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+        
+        .instructions-list {
+            counter-reset: step-counter;
+        }
+        
+        /* Print Recipe Button Styling - Match index.html cards */
+        .btn-action.print-recipe {
+            background: none;
+            border: none;
+            color: var(--text-muted);
+            cursor: pointer;
+            padding: 0.5rem;
+            border-radius: 4px;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 36px;
+            height: 36px;
+            position: relative;
+        }
+
+        .btn-action.print-recipe:hover {
+            color: var(--primary);
+            background: rgba(76, 175, 80, 0.1);
+        }
+
+        .btn-action.print-recipe i {
+            font-size: 1.1rem;
+        }
+
+        /* Tooltip for print button */
+        .btn-action.print-recipe::after {
+            content: 'Print Recipe';
+            position: absolute;
+            top: -40px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--dark);
+            color: white;
+            padding: 0.3rem 0.8rem;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        .btn-action.print-recipe:hover::after {
+            opacity: 1;
+            top: -45px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <a href="../index.html" class="logo" style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 1.3rem; text-decoration: none; color: var(--text);">
+                    <span style="font-size: 1.8rem;">🥜</span>
+                    <span>Crunchy Delights</span>
+                </a>
+                <div class="nav-links">
+                    <a href="../index.html#features">Features</a>
+                    <a href="../index.html#recipes">Recipes</a>
+                    <a href="../index.html#subscribe">Subscribe</a>
+                    <a href="../blog.html" class="btn btn-outline">
+                        <i class="fas fa-utensils"></i> All Recipes
+                    </a>
+                </div>
+                <button class="mobile-menu-btn" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Recipe Hero Section -->
+    <section class="recipe-hero">
+        <div class="container">
+            <div class="recipe-hero-content">
+                <div class="recipe-hero-image">
+                    <img src="../images/No-Bake Energy Balls.jpg" alt="No-Bake Energy Balls" class="hero-image">
+                </div>
+                <div class="recipe-info-card">
+                    <div class="recipe-category">Snacks</div>
+                    <h1 class="recipe-title">No-Bake Energy Balls</h1>
+                    <div class="recipe-rating">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="rating-text">(4.9) • 89 reviews</span>
+                    </div>
+                    <div class="recipe-meta">
+                        <span class="meta-item">
+                            <i class="far fa-clock"></i>
+                            <span>10 min</span>
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-signal"></i>
+                            <span>Easy</span>
+                        </span>
+                        <span class="meta-item">
+                            <i class="fas fa-users"></i>
+                            <span>12 servings</span>
+                        </span>
+                    </div>
+                    <div class="recipe-actions">
+                        <button class="btn-action save-recipe" data-recipe-id="no-bake-energy-balls" aria-label="Save recipe">
+                            <i class="far fa-bookmark"></i>
+                            <span>Save</span>
+                        </button>
+                        <button class="btn-action print-recipe" data-recipe-id="no-bake-energy-balls" aria-label="Print recipe">
+                            <i class="fas fa-print"></i>
+                            <span>Print</span>
+                        </button>
+                        <button class="btn-action share-recipe" data-recipe-id="no-bake-energy-balls" aria-label="Share recipe">
+                            <i class="fas fa-share-alt"></i>
+                            <span>Share</span>
+                        </button>
+                    </div>
+                    
+                    <!-- Social Sharing -->
+                    <div class="social-sharing">
+                        <h3>Share this recipe</h3>
+                        <div class="share-buttons">
+                            <button class="share-btn facebook" data-platform="facebook">
+                                <i class="fab fa-facebook-f"></i>
+                                <span>Facebook</span>
+                            </button>
+                            <button class="share-btn twitter" data-platform="twitter">
+                                <i class="fab fa-twitter"></i>
+                                <span>Twitter</span>
+                            </button>
+                            <button class="share-btn pinterest" data-platform="pinterest">
+                                <i class="fab fa-pinterest"></i>
+                                <span>Pinterest</span>
+                            </button>
+                            <button class="share-btn email" data-platform="email">
+                                <i class="fas fa-envelope"></i>
+                                <span>Email</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Main Content Section -->
+    <section class="recipe-content">
+        <div class="container">
+            <div class="recipe-main">
+                <!-- Ingredients Section -->
+                <div class="ingredients-section">
+                    <div class="section-header">
+                        <h2>Ingredients</h2>
+                        <div class="serving-adjuster">
+                            <label>Servings:</label>
+                            <button class="adjust-btn decrease" data-action="decrease">
+                                <i class="fas fa-minus"></i>
+                            </button>
+                            <span class="serving-count">12</span>
+                            <button class="adjust-btn increase" data-action="increase">
+                                <i class="fas fa-plus"></i>
+                            </button>
+                        </div>
+                    </div>
+                    <ul class="ingredients-list">
+                        <li class="ingredient-item">
+                            <input type="checkbox" class="ingredient-checkbox" id="ing1">
+                            <label for="ing1" class="ingredient-text">
+                                <span class="ingredient-amount">1 cup</span>
+                                <span class="ingredient-name">rolled oats</span>
+                            </label>
+                        </li>
+                        <li class="ingredient-item">
+                            <input type="checkbox" class="ingredient-checkbox" id="ing2">
+                            <label for="ing2" class="ingredient-text">
+                                <span class="ingredient-amount">1/2 cup</span>
+                                <span class="ingredient-name">almond butter</span>
+                            </label>
+                        </li>
+                        <li class="ingredient-item">
+                            <input type="checkbox" class="ingredient-checkbox" id="ing3">
+                            <label for="ing3" class="ingredient-text">
+                                <span class="ingredient-amount">1/3 cup</span>
+                                <span class="ingredient-name">honey</span>
+                            </label>
+                        </li>
+                        <li class="ingredient-item">
+                            <input type="checkbox" class="ingredient-checkbox" id="ing4">
+                            <label for="ing4" class="ingredient-text">
+                                <span class="ingredient-amount">1/2 cup</span>
+                                <span class="ingredient-name">ground flaxseed</span>
+                            </label>
+                        </li>
+                        <li class="ingredient-item">
+                            <input type="checkbox" class="ingredient-checkbox" id="ing5">
+                            <label for="ing5" class="ingredient-text">
+                                <span class="ingredient-amount">1/2 cup</span>
+                                <span class="ingredient-name">mini chocolate chips</span>
+                            </label>
+                        </li>
+                        <li class="ingredient-item">
+                            <input type="checkbox" class="ingredient-checkbox" id="ing6">
+                            <label for="ing6" class="ingredient-text">
+                                <span class="ingredient-amount">1 tsp</span>
+                                <span class="ingredient-name">vanilla extract</span>
+                            </label>
+                        </li>
+                        <li class="ingredient-item">
+                            <input type="checkbox" class="ingredient-checkbox" id="ing7">
+                            <label for="ing7" class="ingredient-text">
+                                <span class="ingredient-amount">2 tbsp</span>
+                                <span class="ingredient-name">chia seeds</span>
+                            </label>
+                        </li>
+                        <li class="ingredient-item">
+                            <input type="checkbox" class="ingredient-checkbox" id="ing8">
+                            <label for="ing8" class="ingredient-text">
+                                <span class="ingredient-amount">1/4 cup</span>
+                                <span class="ingredient-name">shredded coconut (optional)</span>
+                            </label>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Instructions Section -->
+                <div class="instructions-section">
+                    <h2>Instructions</h2>
+                    <ul class="instructions-list">
+                        <li class="instruction-step">
+                            <div class="step-number"></div>
+                            <div class="step-content">
+                                <input type="checkbox" class="step-checkbox" id="step1">
+                                <label for="step1" class="step-text">In a large bowl, mix together oats, almond butter, honey, ground flaxseed, chocolate chips, vanilla, and chia seeds until well combined.</label>
+                            </div>
+                        </li>
+                        <li class="instruction-step">
+                            <div class="step-number"></div>
+                            <div class="step-content">
+                                <input type="checkbox" class="step-checkbox" id="step2">
+                                <label for="step2" class="step-text">Cover the mixture and chill in the refrigerator for 30 minutes to make it easier to handle.</label>
+                            </div>
+                        </li>
+                        <li class="instruction-step">
+                            <div class="step-number"></div>
+                            <div class="step-content">
+                                <input type="checkbox" class="step-checkbox" id="step3">
+                                <label for="step3" class="step-text">Once chilled, roll the mixture into 1-inch balls using your hands or a small cookie scoop.</label>
+                            </div>
+                        </li>
+                        <li class="instruction-step">
+                            <div class="step-number"></div>
+                            <div class="step-content">
+                                <input type="checkbox" class="step-checkbox" id="step4">
+                                <label for="step4" class="step-text">Optional: Roll the balls in shredded coconut for extra flavor and texture.</label>
+                            </div>
+                        </li>
+                        <li class="instruction-step">
+                            <div class="step-number"></div>
+                            <div class="step-content">
+                                <input type="checkbox" class="step-checkbox" id="step5">
+                                <label for="step5" class="step-text">Store in an airtight container in the refrigerator for up to 2 weeks. Enjoy as a healthy snack!</label>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Breakdown -->
+    <section class="nutrition-breakdown">
+        <div class="container">
+            <h2>Nutrition Information</h2>
+            <div class="nutrition-grid">
+                <div class="nutrition-card">
+                    <div class="nutrition-value">135</div>
+                    <div class="nutrition-label">Calories</div>
+                </div>
+                <div class="nutrition-card">
+                    <div class="nutrition-value">3g</div>
+                    <div class="nutrition-label">Protein</div>
+                </div>
+                <div class="nutrition-card">
+                    <div class="nutrition-value">18g</div>
+                    <div class="nutrition-label">Carbs</div>
+                </div>
+                <div class="nutrition-card">
+                    <div class="nutrition-value">7g</div>
+                    <div class="nutrition-label">Fat</div>
+                </div>
+                <div class="nutrition-card">
+                    <div class="nutrition-value">3g</div>
+                    <div class="nutrition-label">Fiber</div>
+                </div>
+                <div class="nutrition-card">
+                    <div class="nutrition-value">12g</div>
+                    <div class="nutrition-label">Sugar</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About the Author -->
+    <section class="author-section">
+        <div class="container">
+            <div class="author-card">
+                <div class="author-avatar">
+                    <img src="../images/authors/nutritionist-john.jpg" alt="Nutritionist John Smith" class="author-photo">
+                </div>
+                <div class="author-info">
+                    <h3 class="author-name">John Smith, RD</h3>
+                    <p class="author-title">🥗 Registered Dietitian & Sports Nutritionist</p>
+                    <p class="author-bio">Specializes in sports nutrition and protein-rich meals. With 8 years of experience helping athletes and fitness enthusiasts fuel their bodies with wholesome, energy-packed foods.</p>
+                    <div class="author-stats">
+                        <span class="stat-item">
+                            <i class="fas fa-utensils"></i>
+                            <span>12 Recipes</span>
+                        </span>
+                        <span class="stat-item">
+                            <i class="fas fa-star"></i>
+                            <span>4.7 Rating</span>
+                        </span>
+                        <span class="stat-item">
+                            <i class="fas fa-users"></i>
+                            <span>890 Followers</span>
+                        </span>
+                    </div>
+                    <div class="author-actions">
+                        <a href="../authors/nutritionist-john.html" class="btn btn-outline">View Profile</a>
+                        <button class="btn btn-primary follow-author" data-author="nutritionist-john">Follow</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Recipes -->
+    <section class="related-recipes">
+        <div class="container">
+            <h2>You might also like</h2>
+            <div class="related-grid">
+                <a href="rainbow-veggie-power-bowl.html" class="related-recipe-card">
+                    <img src="../images/Rainbow Veggie Power Bowl.jpg" alt="Rainbow Veggie Power Bowl" class="related-recipe-image">
+                    <div class="related-recipe-content">
+                        <h4 class="related-recipe-title">Rainbow Veggie Power Bowl</h4>
+                        <div class="related-recipe-meta">
+                            <span>⏱️ 15 min</span>
+                            <span>🔥 Easy</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="superfood-smoothie-bowl.html" class="related-recipe-card">
+                    <img src="../images/Superfood Smoothie Bow.jpg" alt="Superfood Smoothie Bowl" class="related-recipe-image">
+                    <div class="related-recipe-content">
+                        <h4 class="related-recipe-title">Superfood Smoothie Bowl</h4>
+                        <div class="related-recipe-meta">
+                            <span>⏱️ 5 min</span>
+                            <span>🔥 Easy</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="chocolate-avocado-mousse.html" class="related-recipe-card">
+                    <img src="../images/Chocolate Avocado Mousse.jpg" alt="Chocolate Avocado Mousse" class="related-recipe-image">
+                    <div class="related-recipe-content">
+                        <h4 class="related-recipe-title">Chocolate Avocado Mousse</h4>
+                        <div class="related-recipe-meta">
+                            <span>⏱️ 20 min</span>
+                            <span>🔥 Medium</span>
+                        </div>
+                    </div>
+                </a>
+                <a href="mixed-nuts-dried-fruits.html" class="related-recipe-card">
+                    <img src="../images/Mixed Nuts & Dried Fruits.jpg" alt="Mixed Nuts & Dried Fruits" class="related-recipe-image">
+                    <div class="related-recipe-content">
+                        <h4 class="related-recipe-title">Mixed Nuts & Dried Fruits</h4>
+                        <div class="related-recipe-meta">
+                            <span>⏱️ 5 min</span>
+                            <span>🔥 Easy</span>
+                        </div>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-about">
+                    <a href="../index.html" class="footer-logo" style="display: flex; align-items: center; gap: 0.5rem; font-weight: 700; font-size: 1.2rem; text-decoration: none; color: var(--text);">
+                        <span style="font-size: 1.5rem;">🥜</span>
+                        <span>Crunchy Delights</span>
+                    </a>
+                    <p>Delicious, healthy recipes made with love and the finest natural ingredients.</p>
+                    <div class="social-links">
+                        <a href="https://facebook.com/crunchydelights" aria-label="Facebook" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://instagram.com/crunchydelights_official" aria-label="Instagram" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com/crunchydelights" aria-label="Twitter" target="_blank"><i class="fab fa-twitter"></i></a>
+                        <a href="https://pinterest.com/crunchydelights_recipes" aria-label="Pinterest" target="_blank"><i class="fab fa-pinterest-p"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="../index.html">Home</a></li>
+                        <li><a href="../index.html#features">Features</a></li>
+                        <li><a href="../index.html#recipes">Recipes</a></li>
+                        <li><a href="../blog.html">All Recipes</a></li>
+                        <li><a href="../index.html#subscribe">Newsletter</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="../legal/privacy-policy.html">Privacy Policy</a></li>
+                        <li><a href="../legal/terms-of-service.html">Terms of Service</a></li>
+                        <li><a href="../legal/cookie-policy.html">Cookie Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="../blog.html">🥣 Breakfast</a></li>
+                        <li><a href="../blog.html">🥗 Lunch</a></li>
+                        <li><a href="../blog.html">🍝 Dinner</a></li>
+                        <li><a href="../blog.html">🥜 Snacks</a></li>
+                        <li><a href="../blog.html">🍰 Desserts</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Crunchy Delights. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="../js/main.js"></script>
+    <script src="../js/recipe-page.js"></script>
+    <script src="../js/social-sharing.js"></script>
+</body>
+</html>

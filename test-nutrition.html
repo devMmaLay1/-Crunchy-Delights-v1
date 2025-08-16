@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nutrition Toggle Test</title>
+    <link rel="stylesheet" href="2048/main.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body style="padding: 2rem;">
+    <div class="recipe-card" style="max-width: 400px;">
+        <div class="recipe-content">
+            <h3>Test Recipe</h3>
+            <p>Testing nutrition toggle functionality</p>
+            
+            <div class="nutrition-info">
+                <div class="nutrition-header">
+                    <span>Nutrition Information</span>
+                    <i class="fas fa-chevron-down"></i>
+                </div>
+                <div class="nutrition-details">
+                    <div class="nutrition-item">
+                        <span>Calories</span>
+                        <span class="nutrition-value">350 kcal</span>
+                    </div>
+                    <div class="nutrition-item">
+                        <span>Protein</span>
+                        <span class="nutrition-value">15g</span>
+                    </div>
+                    <div class="nutrition-item">
+                        <span>Carbs</span>
+                        <span class="nutrition-value">60g</span>
+                    </div>
+                    <div class="nutrition-item">
+                        <span>Fat</span>
+                        <span class="nutrition-value">10g</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Toggle nutrition information
+        document.addEventListener('click', function (e) {
+            if (e.target.closest('.nutrition-header')) {
+                const header = e.target.closest('.nutrition-header');
+                const details = header.nextElementSibling;
+
+                console.log('Nutrition header clicked');
+                console.log('Header:', header);
+                console.log('Details:', details);
+                console.log('Details initial classes:', details.className);
+                
+                header.classList.toggle('collapsed');
+                details.classList.toggle('show');
+                
+                console.log('Header classes after toggle:', header.className);
+                console.log('Details classes after toggle:', details.className);
+                
+                // Check computed styles
+                const computedStyle = window.getComputedStyle(details);
+                console.log('Max-height after toggle:', computedStyle.maxHeight);
+            }
+        });
+        
+        // Test on page load
+        document.addEventListener('DOMContentLoaded', function() {
+            const details = document.querySelector('.nutrition-details');
+            const computedStyle = window.getComputedStyle(details);
+            console.log('Initial max-height:', computedStyle.maxHeight);
+            console.log('Initial classes:', details.className);
+        });
+    </script>
+</body>
+</html>
